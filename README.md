@@ -1,13 +1,16 @@
-Hey, my name is Mateo McKee. I'm a software engineer and computer science student at the University of Texas at San Antonio.  
-  
-My career goal is to build impactful tech that directly benefits society, and pushes the boundaries of what we thought possible. I'm concentrating my studies in systems and security. I'm interested in low-level programming, security, and systems engineering.
+# Mateo McKee
 
-### My Experience
+CS student at UTSA. I work close to the hardware: compilers, systems, security.
 
-• SWE Intern @ [Apple](https://www.apple.com/) (summer 2025)  
-• SWE Intern @ [Uber](https://www.uber.com/) (summer 2024)  
-• IT Intern @ [Cotton Holdings Inc.](https://cottonholdings.com/) (summer 2023)  
+```
+$ whoami
+mateo
+$ cat ~/.interests
+compilers · kernels · offensive security · things that touch silicon
+```
 
-### Let's Connect
-• ✉️ [mateomckee64@gmail.com](mailto:mateomckee64@gmail.com)  
-• 🟦 [linkedin.com/in/mateo-mckee/](https://www.linkedin.com/in/mateo-mckee/)  
+Previously built things at Apple and Uber. I spend my time below the abstraction.
+
+---
+
+**mateomckee64@gmail.com** · **[github.com/mateomckee](https://github.com/mateomckee)** · **[linkedin.com/in/mateo-mckee](https://linkedin.com/in/mateo-mckee)**
