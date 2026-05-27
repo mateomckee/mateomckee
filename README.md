@@ -1,6 +1,6 @@
 Mateo McKee
 
-I work close to the hardware: compilers, systems, security.
+I code close to the hardware: compilers, systems, security.
 
 ```
 $ whoami
