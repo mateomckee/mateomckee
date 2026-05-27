@@ -1,6 +1,6 @@
 Mateo McKee
 
-CS student at UTSA. I work close to the hardware: compilers, systems, security.
+I work close to the hardware: compilers, systems, security.
 
 ```
 $ whoami
