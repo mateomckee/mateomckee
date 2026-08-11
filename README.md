@@ -1,20 +1,15 @@
 Mateo McKee
 
-I code close to the hardware: compilers, systems, security.
+I code close to hardware: compilers, systems, security.
 
 ```
 $ whoami
 mateo
 $ cat ~/.interests
-compilers · kernels · offensive security · things that touch silicon
+compilers, kernels, security, things that touch silicon
 ```
 
-Previously built things at Apple and Uber. I spend my time below the abstraction.
-
-Current projects I'm working on (ontop of university/internships):
-  - ~~nacc Compiler MVP~~
-  - nacc Compiler extension (structs, preprocessor, register allocation)
-  - keel Kernel MVP
+Built things at Neuralink, Apple, and Uber. I spend my time below the abstraction.
 
 ---
 
