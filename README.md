@@ -1,15 +1,4 @@
-Mateo McKee
-
-I code close to hardware: compilers, systems, security.
-
-```
-$ whoami
-mateo
-$ cat ~/.interests
-compilers, kernels, security, things that touch silicon
-```
-
-Built things at Neuralink, Apple, and Uber. I spend my time below the abstraction.
+Hi, I'm Mateo McKee. I build low-level systems to help people.
 
 ---
 
